@@ -5,5 +5,5 @@
 ![](https://github.com/user-attachments/assets/7bf1f3d1-69bf-40ec-a108-add23fd4584e)
 ## Étape 3 : Script Frida
 ![](https://github.com/user-attachments/assets/36c94179-b4ee-4165-bc18-5d1ede70f98d)
-## Étape 5 : Récupération du flag
+## Étape 4 : Récupération du flag
 ![](https://github.com/user-attachments/assets/3d0534fb-e8a7-48b3-941f-2c4f5e43945a)
